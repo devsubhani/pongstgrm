@@ -40,3 +40,4 @@ src/css/*.min.css
 src/css/*.min.css.map
 src/js/*.min.js
 src/js/*.min.js.map
+config.bat
